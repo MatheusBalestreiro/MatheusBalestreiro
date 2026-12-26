@@ -8,7 +8,7 @@
 <h2 align="center">🚀 Tecnologias</h2>
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,postgres,csharp" />
+    <img src="https://skillicons.dev/icons?i=git,github,postgres" />
   </a>
 </div>
 <br>
